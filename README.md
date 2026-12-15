@@ -27,6 +27,8 @@
 
 现在也可以给小院留张照片。进屋翻翻书架，就能看见这几天写下的几句话和留下的画面。
 
-**[进入小院](https://josephinexyy.github.io/product-portfolio/garden/)** · [下载离线版 v0.28.0](https://josephinexyy.github.io/product-portfolio/garden/aini-laoji-v0.28.0.zip) · [看玩法与迭代](https://github.com/josephinexyy/product-portfolio/blob/main/cases/aini-laoji.md) · [更新历史](https://github.com/josephinexyy/product-portfolio/blob/main/cases/aini-laoji-changelog.md)
+这次给 Milky 加了个小玩法。点点它，一起去草地上捡三朵花，编个花冠给它戴。趁它还没跑远，拍张照片放进今天的日记。
+
+**[进入小院](https://josephinexyy.github.io/product-portfolio/garden/)** · [下载离线版 v0.29.0](https://josephinexyy.github.io/product-portfolio/garden/aini-laoji-v0.29.0.zip) · [看玩法与迭代](https://github.com/josephinexyy/product-portfolio/blob/main/cases/aini-laoji.md) · [更新历史](https://github.com/josephinexyy/product-portfolio/blob/main/cases/aini-laoji-changelog.md)
 
 两个作品的需求、流程和体验由我设计，使用 AI 辅助实现。[查看作品集](https://github.com/josephinexyy/product-portfolio) · [反馈问题或建议](https://github.com/josephinexyy/product-portfolio/issues/new/choose)
