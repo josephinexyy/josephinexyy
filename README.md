@@ -1,5 +1,7 @@
 # Hello，我是 Josephine Xiang 👋
 
+**[Explore my 3D studio →](https://josephinexyy.github.io/product-portfolio/studio/)**
+
 本科和硕士都在 USYD 读的。做产品这件事，好像挺合我的天性。拿到一个东西，我很自然就会站到用它的人那边想：我会在什么时候用它？真到了那个时候，这一步顺手吗？
 
 学了很多专业 which really helps me a lot —— MKTG 和 BA 帮我把这种直觉变成了一套做事的方法：先看谁在用、怎么选，再去验证自己的判断。DA 和 ECON 则让我习惯多问一句：眼前的现象是怎么发生的？换个条件，我的解释还站得住吗？
